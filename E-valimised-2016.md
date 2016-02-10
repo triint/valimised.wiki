@@ -2,4 +2,4 @@
 
 # 1. etapp
 * Rakenduse koodirepositooriumi üles seadmine
-* Prototüüp
+* [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp)
