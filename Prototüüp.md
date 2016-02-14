@@ -13,3 +13,11 @@ Kandidaadid sisselogitud hääletatud
 Sisselogitud kandideerimata hääletamata 
 
 ![](https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/sisselogitud_kandideerimata_h%C3%A4%C3%A4letamata.png)
+
+Sisselogitud kandideeritud hääletatud
+
+![](https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/sisselogitud_kandideeritud_h%C3%A4%C3%A4letatud.png)
+
+Sisselogitud seaded
+
+![](https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/seaded.png)
