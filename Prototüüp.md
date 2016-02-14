@@ -18,6 +18,22 @@ Sisselogitud kandideeritud hääletatud
 
 ![](https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/sisselogitud_kandideeritud_h%C3%A4%C3%A4letatud.png)
 
+Statistika
+
+![]
+(https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/Statistika.PNG)
+
+Statistika kandidaatide lõikes
+
+![]
+(https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/Statistika_kandidaat.PNG)
+
+Statistika parteide lõikes
+
+![]
+(https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/Statistika_parteid.PNG)
+
+
 Sisselogitud seaded
 
 ![](https://github.com/triint/valimised/blob/master/Protot%C3%BC%C3%BCp/seaded.png)
