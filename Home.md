@@ -3,5 +3,9 @@
 Triin Tari, Kert Pellis, Gregor Pruunsild
 
 # 1. etapp
-* Rakenduse koodirepositooriumi üles seadmine
-* [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp)
+* 1.10 Rakenduse koodirepositooriumi üles seadmine
+* 2.10 [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp)
+
+# 2. etapp
+* 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
+* 3.6 Projektiplaan (tähtajaline, 2. etapp)
