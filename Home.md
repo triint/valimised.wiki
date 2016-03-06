@@ -19,5 +19,8 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 # 5. etapp
 
 # 6. etapp
+* 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
+* 3.3 Automaattestid (tähtajaline, 6. etapp)
+* 3.4 Jõudlustestid (tähtajaline, 6. etapp)
 
 # 7. etapp
