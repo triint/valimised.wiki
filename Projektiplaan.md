@@ -4,12 +4,6 @@ Kasutame php, html, MySQL, javascript
 
 ### Rollide jaotus
 
-Testimine - 
-Andmebaasid - 
-Server side - 
-Dokumentatsioon -
-Veebilehe disain - 
-
-VÕIB KA TÄPSEMALT TEHA?? 
+Projekti liikmete kogemusi ja oskuseid arvestades otsustasime, et täielikult rolle omavahel ei jaota ning kõik peavad olema kursis terve projektiga.
 
 ### Kava
