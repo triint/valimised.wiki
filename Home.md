@@ -2,6 +2,8 @@
 
 Triin Tari, Kert Pellis, Gregor Pruunsild
 
+Kokku: 84p
+
 # 1. etapp (4p)
 * 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
 * 2.10 [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp) (3p)
@@ -22,27 +24,31 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 * 1.3 Agregeeritud andmete esitamine (1p)
 * 2.8 Mitmekeelne kasutajaliides (3p)
 
-# 4. etapp (10.aprill) (10p)
+# 4. etapp (10.aprill) (11p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* Aknasuuruste tugi (1p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * 2.3 Autentimine (3p)
 * 1.8 Meldimine (1p)
 
-# 5. etapp (24.aprill)(6p)
+# 5. etapp (24.aprill)(7p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* Aknasuuruste tugi (1p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 
-# 6. etapp (8.mai) (24p)
+# 6. etapp (8.mai) (25p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* Aknasuuruste tugi (1p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (6p)
 * 3.3 Automaattestid (6p)
 * 3.4 Jõudlustestid (6p)
 
-# 7. etapp (22.mai) (6p)
+# 7. etapp (22.mai) (7p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* Aknasuuruste tugi (1p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
