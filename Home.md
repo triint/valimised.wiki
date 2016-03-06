@@ -7,20 +7,30 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 * 2.10 [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp) (3p)
 
 # 2. etapp 
-* 8.1 HTML kehtivus
-* 8.2 CSS kehtivus 
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
 * 3.5 Rakenduse ülesseadmine testkeskkonda 
 * 3.6 [Projektiplaan] (https://github.com/triint/valimised/wiki/Projektiplaan)
 
 # 3. etapp
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
 
 # 4. etapp
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
 
 # 5. etapp
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
 
 # 6. etapp
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
 * 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
 * 3.3 Automaattestid (tähtajaline, 6. etapp)
 * 3.4 Jõudlustestid (tähtajaline, 6. etapp)
 
 # 7. etapp
+* 8.1 HTML kehtivus (2p)
+* 8.2 CSS kehtivus (2p)
