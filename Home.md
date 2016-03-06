@@ -9,4 +9,4 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 # 2. etapp
 * JOOKSVAD KA 
 * 3.5 Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
-* 3.6 Projektiplaan (tähtajaline, 2. etapp)
+* 3.6 [Projektiplaan] (https://github.com/triint/valimised/wiki/Projektiplaan)
