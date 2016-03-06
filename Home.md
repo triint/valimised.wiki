@@ -2,7 +2,7 @@
 
 Triin Tari, Kert Pellis, Gregor Pruunsild
 
-Kokku: 103p
+Kokku: 111,4p
 
 # 1. etapp (4p)
 * 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
@@ -25,7 +25,7 @@ Kokku: 103p
 * 1.3 Agregeeritud andmete esitamine (1p)
 * 2.8 Mitmekeelne kasutajaliides (3p)
 
-# 4. etapp (10.aprill) (15p)
+# 4. etapp (10.aprill) (18p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Aknasuuruste tugi (1p)
@@ -34,14 +34,16 @@ Kokku: 103p
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * 2.3 Autentimine (3p)
 * 1.8 Meldimine (1p)
+* 2.9 Autoriseerimine (3p)
 
-# 5. etapp (24.aprill) (11p)
+# 5. etapp (24.aprill) (13,4p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Aknasuuruste tugi (1p)
 * Veebilehitsejate tugi (1p)
 * Heade praktikate järgimine (3p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
+* 2.2 Pangalingi kasutamine (2,4p)
 
 # 6. etapp (8.mai) (29p)
 * HTML kehtivus (2p)
