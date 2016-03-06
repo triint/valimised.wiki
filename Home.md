@@ -2,7 +2,7 @@
 
 Triin Tari, Kert Pellis, Gregor Pruunsild
 
-# 1. etapp (1+3)
+# 1. etapp (4p)
 * 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
 * 2.10 [Prototüüp](https://github.com/triint/valimised/wiki/Protot%C3%BC%C3%BCp) (3p)
 
