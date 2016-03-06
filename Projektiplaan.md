@@ -1,8 +1,6 @@
 ### Tehnoloogiad ja kodeerimiskeeled
 
-Kasutame php, html, MySQL.....
-Baasina kasutame ..... raamistikku.
-
+Kasutame php, html, MySQL, javascript
 
 ### Rollide jaotus
 
