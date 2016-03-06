@@ -13,18 +13,21 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 * 3.5 Rakenduse ülesseadmine testkeskkonda (6p)
 * 3.6 [Projektiplaan] (https://github.com/triint/valimised/wiki/Projektiplaan) (6p)
 
-# 3. etapp (27.märts) (9p)
+# 3. etapp (27.märts) (12p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * 1.1 Andmete salvestamine andmebaasi (1p)
 * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
 * 1.3 Agregeeritud andmete esitamine (1p)
+* 2.8 Mitmekeelne kasutajaliides (3p)
 
-# 4. etapp (10.aprill) (6p)
+# 4. etapp (10.aprill) (10p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
+* 2.3 Autentimine (3p)
+* 1.8 Meldimine (1p)
 
 # 5. etapp (24.aprill)(6p)
 * HTML kehtivus (2p)
