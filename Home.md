@@ -2,7 +2,7 @@
 
 Triin Tari, Kert Pellis, Gregor Pruunsild
 
-Kokku: 111,4p
+Kokku: 112,6p
 
 # 1. etapp (4p)
 * 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
@@ -15,15 +15,15 @@ Kokku: 111,4p
 * 3.5 Rakenduse ülesseadmine testkeskkonda (6p)
 * 3.6 [Projektiplaan] (https://github.com/triint/valimised/wiki/Projektiplaan) (6p)
 
-# 3. etapp (27.märts) (15p)
+# 3. etapp (27.märts) (16,2p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Heade praktikate järgimine (3p)
-* 1.1 Andmete salvestamine andmebaasi (1p)
-* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
-* 1.3 Agregeeritud andmete esitamine (1p)
-* 2.8 Mitmekeelne kasutajaliides (3p)
+* 1.1 Andmete salvestamine andmebaasi (1,2p)
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1,2p)
+* 1.3 Agregeeritud andmete esitamine (1,2p)
+* 2.8 Mitmekeelne kasutajaliides (3,6p)
 
 # 4. etapp (10.aprill) (18p)
 * HTML kehtivus (2p)
