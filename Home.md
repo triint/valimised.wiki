@@ -12,7 +12,7 @@ Kokku: 112,6p
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
-* 3.5 Rakenduse ülesseadmine testkeskkonda (6p)
+* 3.5 [Rakenduse ülesseadmine testkeskkonda] (http://votefy.cs.ut.ee/)  (6p)
 * 3.6 [Projektiplaan] (https://github.com/triint/valimised/wiki/Projektiplaan) (6p)
 
 # 3. etapp (27.märts) (16,2p)
