@@ -15,6 +15,9 @@ Triin Tari, Kert Pellis, Gregor Pruunsild
 # 3. etapp (27.märts)
 * 8.1 HTML kehtivus (2p)
 * 8.2 CSS kehtivus (2p)
+* 1.1 Andmete salvestamine andmebaasi (1p)
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) (1p)
+* 1.3 Agregeeritud andmete esitamine (1p)
 
 # 4. etapp (10.aprill)
 * 8.1 HTML kehtivus (2p)
