@@ -2,10 +2,10 @@
 
 ## Etapp 4 (Praegune)
 
-* Andmete salvestamine andmebaasi
+* Veebilehitsejate tugi (1p)
 
-* Mitmekeelne kasutajaliides
+* 1.1 Andmete salvestamine andmebaasi (1p)
 
-* Veebilehitsejate tugi
+* 2.8 Mitmekeelne kasutajaliides (3p)
 
-* Autoriseerimine
+* 2.9 Autoriseerimine (3p)
