@@ -36,7 +36,7 @@ Kokku: 112,6p
 * 1.8 Meldimine (1p)
 * 2.9 Autoriseerimine (3p)
 
-# 5. etapp (24.aprill) (13,4p)
+# [5. etapp] (https://github.com/triint/valimised/wiki/5.-Etapp) (24.aprill) (13,4p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Aknasuuruste tugi (1p)
