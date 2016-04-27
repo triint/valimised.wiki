@@ -25,7 +25,7 @@ Kokku: 112,6p
 * 1.3 Agregeeritud andmete esitamine (1,2p)
 * 2.8 Mitmekeelne kasutajaliides (3,6p)
 
-# 4. etapp (10.aprill) (18p)
+# [4. etapp] (https://github.com/triint/valimised/wiki/4.-Etapp) (10.aprill) (18p)
 * HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Aknasuuruste tugi (1p)
