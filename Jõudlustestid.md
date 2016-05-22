@@ -2,4 +2,4 @@
 
 ## Summary Report
 
-![](automaattestid/summary.png)
+![](/automaattestid/summary.png)
