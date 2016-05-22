@@ -1,12 +1,12 @@
 # Näitajad
 
-Pagespeed tulemused enne:
+### Pagespeed tulemused enne:
 
 Mobile: 88/100
 
 Desktop: 92/100
 
-Pagespeed tulemused pärast:
+### Pagespeed tulemused pärast:
 
 Mobile: 90/100
 
