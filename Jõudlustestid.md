@@ -2,4 +2,4 @@
 
 ## Summary Report
 
-![](/automaattestid/summary.png)
+![](https://github.com/triint/valimised/blob/master/automaattestid/summary.png)
