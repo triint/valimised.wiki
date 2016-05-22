@@ -1,4 +1,4 @@
-# Tulemused
+# Näitajad
 
 Pagespeed tulemused enne:
 
@@ -20,6 +20,12 @@ Seda kasutab leht jQuery ja Google Chart laadimisel, kuna mõlemad on väga mahu
 
 ##Leverage browser caching
 
-Seda võtet ei kasutatud, kuna 
+Seda võtet ei kasutatud, kuna .css fail mida pakkus cachida on alla 1KB, siis selle kasu pole olemas või on väga minimaalne.
 
 ##Enable compression
+
+Seda võtet kasutati lehtede jaoks, mis samuti on väga väiksed, mille tõttu märgatavat vahet pole olemas.
+
+# Tulemused
+
+Kuna lehed on minimaalse suurusega, minimaalse kujundusega, siis võimalik kasu optimeerimisest on märkamatu
